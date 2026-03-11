@@ -1,2 +1,4 @@
 # Currency-Convertor-Async-Javascript
-A Currency Convertor app built from using html, css and javascript. This helps in getting Real Time Data of currency rate of various countries of the world using fetch API.
+A simple currency converter built using HTML, CSS, and JavaScript.
+The app fetches real-time exchange rates using a public Exchange Rate API
+and allows users to convert between multiple currencies instantly.
